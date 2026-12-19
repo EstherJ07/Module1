@@ -1,5 +1,5 @@
 # Datatypes-Character Literal in Python
-## Date - 19/12/2026
+## Date - 22/08/2026
 ## 🎯 Aim
 To write a Python program that prints the characters `'T'` and `'a'` using character literals.
 
