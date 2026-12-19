@@ -1,5 +1,7 @@
 
 # Ex 1:Datatypes-Boolean Expression Evaluation in Python
+## Date - 19/12/2026
+
 
 ## 🎯 Aim
 To write a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
